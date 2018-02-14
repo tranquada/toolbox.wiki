@@ -5,7 +5,7 @@ Potential types of tools to describe:
 * Transforms (preprocessors, vectorizers)
 
 ## Context
-*When and where do we use this tool? Executive-level conceptualization ("objectives")*
+*When and where do we use this tool? Executive-level discussion ("objectives")*
 
 1. Purpose
     * What kind of thing does this tool do/what can it tell us?
@@ -19,7 +19,7 @@ Potential types of tools to describe:
     * Related/antecedent processes
 
 ## Practice
-*What does this tool do? Practical conceptualization ("objects")*
+*What does this tool do? Practical discussion ("objects")*
 
 4. Assumptions
     * Theoretical assumptions
@@ -39,7 +39,7 @@ Potential types of tools to describe:
     * What if any changes in units or transformations affect comparability of metrics to other tools?
 
 ## Code
-*How do I implement this tool in code? Programming-level conceptualization ("object-oriented programming")*
+*How do I implement this tool in code? Programming-level discussion ("object-oriented programming")*
 
 7. Basic Code
     * Key code snippets, preferably in pseudocode
@@ -53,7 +53,7 @@ Potential types of tools to describe:
     * What are appropriate visualizations for displaying/interpreting results, checking for errors, visualizing process, etc. for this tool?
 
 ## Meta
-*Why would/could/should I use this tool? Comparative conceptualization ("subjects")*
+*Why would/could/should I use this tool? Water cooler discussion ("subjects")*
 
 10. Advantages / Disadvantages
     * What are the key strengths and weaknesses of this tool from the perspective of a data scientist?
