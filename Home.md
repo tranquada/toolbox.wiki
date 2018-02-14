@@ -29,7 +29,7 @@ Potential types of tools to describe:
         * Variable type and domain (i.e. continuous, positive, etc.)
         * Data restrictions (i.e. datatype, etc.)
         * Antecedent requirements (i.e. clean nulls, scaling, train/test split, etc.)
-    * Mathematical function (if applicable)
+    * Mathematical form (if applicable)
     * Functional diagram (see: [https://en.wikipedia.org/wiki/Functional_block_diagram](https://en.wikipedia.org/wiki/Functional_block_diagram))
     * Outputs
         * What data do we get back from the tool, or what kind of results do we typically want to check?
